@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Ventana de Vault Sync</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+[hidden]{display:none!important}
+a{color:#c4b5fd}a:hover{color:#ddd6fe}
+</style>
+</head>
+<body>
+<div style="width: 1040px; height: 720px; box-sizing: border-box; padding: 24px; background: #08070b; font-family: Inter, system-ui, sans-serif; color: #ece9f2">
+<div style="height: 100%; display: flex; flex-direction: column; background: #121016; border: 1px solid #2e2838; border-radius: 16px; overflow: hidden">
+
+<div style="height: 52px; flex-shrink: 0; display: flex; align-items: center; justify-content: space-between; padding: 0 14px; background: #17131e; border-bottom: 1px solid #2e2838">
+<div style="display: flex; align-items: center; gap: 10px">
+<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 L18 6 L12 9 L6 6 Z" fill="#c4b5fd"/><path d="M6 6 L12 9 L12 23 L6 16 Z" fill="#6d28d9"/><path d="M12 9 L18 6 L18 16 L12 23 Z" fill="#8b5cf6"/></svg>
+<span style="font-size: 15px; font-weight: 600">Vault Sync</span>
+</div>
+<div style="display: flex; gap: 8px">
+<button aria-label="Menú" style="width: 32px; height: 32px; border: 0; border-radius: 8px; background: #241f2e; color: #ece9f2; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ece9f2" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+<button aria-label="Minimizar" style="width: 32px; height: 32px; border: 0; border-radius: 16px; background: #241f2e; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#ece9f2" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M5 18h14"/></svg></button>
+<button aria-label="Cerrar" style="width: 32px; height: 32px; border: 0; border-radius: 16px; background: #241f2e; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#ece9f2" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</div>
+</div>
+
+<div style="flex: 1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; padding: 24px; min-height: 0">
+
+<div style="display: flex; flex-direction: column; gap: 20px">
+<div style="background: #1a1622; border: 1px solid #2e2838; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; align-items: center; gap: 16px">
+<div style="position: relative; width: 64px; height: 64px; border-radius: 18px; background: #2a2140; display: flex; align-items: center; justify-content: center"><svg width="38" height="38" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 L18 6 L12 9 L6 6 Z" fill="#c4b5fd"/><path d="M6 6 L12 9 L12 23 L6 16 Z" fill="#6d28d9"/><path d="M12 9 L18 6 L18 16 L12 23 Z" fill="#8b5cf6"/></svg><span style="position: absolute; right: 6px; bottom: 6px; width: 12px; height: 12px; border-radius: 6px; background: #4ade80; border: 2px solid #2a2140"></span></div>
+<div>
+<div style="font-size: 22px; font-weight: 700">Todo sincronizado</div>
+<div style="font-size: 14px; color: #a39db0">Última vez hoy a las 18:43 · tardó 6 s</div>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="height: 8px; border-radius: 4px; background: #2e2838; overflow: hidden"><div style="width: 100%; height: 100%; background: #8b5cf6"></div></div>
+<div style="display: flex; justify-content: space-between; font-size: 13px; color: #a39db0"><span>Sin cambios pendientes</span><span>Próxima en 2 min</span></div>
+</div>
+<div style="display: flex; gap: 10px">
+<button style="flex: 1; height: 46px; border: 0; border-radius: 12px; background: #7c3aed; color: #ffffff; font: 600 15px Inter, sans-serif">Sincronizar ahora</button>
+<button style="height: 46px; padding: 0 20px; border: 1px solid #3d3550; border-radius: 12px; background: #241f2e; color: #ece9f2; font: 600 15px Inter, sans-serif">Chequear</button>
+</div>
+</div>
+
+<div style="background: #251d12; border: 1px solid #5c4418; border-radius: 16px; padding: 16px 18px; display: flex; align-items: center; gap: 14px">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 20h20z"/><path d="M12 10v4"/><circle cx="12" cy="17" r="0.6" fill="#fbbf24"/></svg>
+<div style="flex: 1">
+<div style="font-size: 14px; font-weight: 600">1 nota en conflicto</div>
+<div style="font-size: 13px; color: #d6c7a8">Compras.conflict1.md — la editaste en dos dispositivos</div>
+</div>
+<button style="height: 36px; padding: 0 14px; border: 1px solid #5c4418; border-radius: 10px; background: #33270f; color: #fde68a; font: 600 13px Inter, sans-serif">Abrir</button>
+</div>
+
+<div style="background: #1a1622; border: 1px solid #2e2838; border-radius: 16px; padding: 8px 18px; display: flex; flex-direction: column">
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid #2e2838"><span style="font-size: 14px; color: #a39db0">Vault</span><span style="font-size: 14px">~/Documentos/Obsidian/Vault</span></div>
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 12px 0"><span style="font-size: 14px; color: #a39db0">Drive</span><span style="font-size: 14px">gdrive:Obsidian/Vault</span></div>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 20px; min-height: 0">
+<div style="background: #1a1622; border: 1px solid #2e2838; border-radius: 16px; padding: 8px 18px; display: flex; flex-direction: column">
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid #2e2838">
+<div><div style="font-size: 15px; font-weight: 500">Sincronización automática</div><div style="font-size: 13px; color: #a39db0">También al iniciar sesión</div></div>
+<button role="switch" aria-checked="true" aria-label="Sincronización automática" style="width: 46px; height: 26px; border: 0; border-radius: 13px; background: #7c3aed; position: relative; padding: 0"><span style="position: absolute; right: 3px; top: 3px; width: 20px; height: 20px; border-radius: 10px; background: #ffffff"></span></button>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 12px 0">
+<label for="intervalo" style="font-size: 15px; font-weight: 500">Cada</label>
+<select id="intervalo" style="height: 36px; padding: 0 12px; border: 1px solid #3d3550; border-radius: 10px; background: #241f2e; color: #ece9f2; font: 500 14px Inter, sans-serif"><option>5 minutos</option><option>15 minutos</option><option>30 minutos</option></select>
+</div>
+</div>
+
+<div style="flex: 1; min-height: 0; background: #1a1622; border: 1px solid #2e2838; border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px"><span style="font-size: 15px; font-weight: 600">Actividad</span><a href="#" style="font-size: 13px; text-decoration: none">Ver registro completo</a></div>
+<div style="display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid #241f2e"><span style="width: 8px; height: 8px; border-radius: 4px; background: #4ade80"></span><span style="font-size: 13px; color: #a39db0; width: 44px">18:43</span><span style="font-size: 14px; flex: 1">Sin cambios</span><span style="font-size: 13px; color: #a39db0">6 s</span></div>
+<div style="display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid #241f2e"><span style="width: 8px; height: 8px; border-radius: 4px; background: #4ade80"></span><span style="font-size: 13px; color: #a39db0; width: 44px">18:38</span><span style="font-size: 14px; flex: 1">↑ 3 notas subidas</span><span style="font-size: 13px; color: #a39db0">8 s</span></div>
+<div style="display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid #241f2e"><span style="width: 8px; height: 8px; border-radius: 4px; background: #4ade80"></span><span style="font-size: 13px; color: #a39db0; width: 44px">18:33</span><span style="font-size: 14px; flex: 1">↓ 1 nota y 12 fotos bajadas</span><span style="font-size: 13px; color: #a39db0">41 s</span></div>
+<div style="display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid #241f2e"><span style="width: 8px; height: 8px; border-radius: 4px; background: #fbbf24"></span><span style="font-size: 13px; color: #a39db0; width: 44px">17:10</span><span style="font-size: 14px; flex: 1">Conflicto en Compras.md</span><span style="font-size: 13px; color: #a39db0">5 s</span></div>
+<div style="display: flex; align-items: center; gap: 12px; padding: 10px 0"><span style="width: 8px; height: 8px; border-radius: 4px; background: #f87171"></span><span style="font-size: 13px; color: #a39db0; width: 44px">16:55</span><span style="font-size: 14px; flex: 1">Sin conexión, se reintentó</span><span style="font-size: 13px; color: #a39db0">—</span></div>
+</div>
+</div>
+
+</div>
+<div style="flex-shrink: 0; display: flex; justify-content: flex-end; padding: 0 24px 12px; font-size: 11px; color: #8a8396">
+<a href="https://github.com/pepicont" style="color: #8a8396; text-decoration: none">© 2026 github/pepicont</a>
+</div>
+</div>
+</div>
+</body>
+</html>

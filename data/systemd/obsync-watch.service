@@ -1,0 +1,16 @@
+[Unit]
+Description=Obsync-GUI: sync when the vault changes
+Documentation=https://github.com/pepicont/Obsync-GUI
+After=network-online.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/obsync watch
+Restart=on-failure
+RestartSec=60
+# 78 = not configured yet: nothing to watch
+RestartPreventExitStatus=78
+Nice=10
+
+[Install]
+WantedBy=default.target

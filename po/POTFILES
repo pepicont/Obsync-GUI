@@ -1,0 +1,7 @@
+extension/obsync-gui@pepicont.github.io/extension.js
+src/obsync_gui/app.py
+src/obsync_gui/dialogs.py
+src/obsync_gui/fmt.py
+src/obsync_gui/window.py
+src/obsync_gui/wizard.py
+src/obsync_gui/backend.py

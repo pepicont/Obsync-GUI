@@ -1,0 +1,6 @@
+{
+  "uuid": "helper@obsync-test",
+  "name": "Obsync-GUI test helper (tests only, never installed)",
+  "description": "Puts the throw-away test shell in unsafe mode so the test script can drive it over D-Bus.",
+  "shell-version": ["51"]
+}

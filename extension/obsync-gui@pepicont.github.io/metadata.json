@@ -1,0 +1,9 @@
+{
+  "uuid": "obsync-gui@pepicont.github.io",
+  "name": "Obsync-GUI",
+  "description": "Sync status and quick actions for Obsync-GUI (Obsidian vaults synced with rclone bisync).",
+  "shell-version": ["51"],
+  "url": "https://github.com/pepicont/Obsync-GUI",
+  "gettext-domain": "obsync-gui",
+  "version-name": "0.1.0"
+}

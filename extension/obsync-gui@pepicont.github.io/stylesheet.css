@@ -1,0 +1,193 @@
+/* Obsync-GUI: values taken from design/Main.html and design/Estados.html */
+
+/* ---------- panel button ---------- */
+.obsync-panel-button:hover,
+.obsync-panel-button:active,
+.obsync-panel-button:checked,
+.obsync-panel-button:focus {
+  background-color: #3a2d55;
+  border-radius: 13px;
+}
+.obsync-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 4px;
+}
+.obsync-dot-ok { background-color: #4ade80; }
+.obsync-dot-warn { background-color: #fbbf24; }
+.obsync-dot-error {
+  width: 10px;
+  height: 10px;
+  border-radius: 5px;
+  background-color: #f87171;
+}
+.obsync-dot-error-label {
+  color: #000000;
+  font-size: 7.5px;
+  font-weight: 800;
+}
+
+/* ---------- menu ---------- */
+.obsync-menu .popup-menu-content {
+  background-color: #1a1622;
+  border: 1px solid #2e2838;
+  border-radius: 18px;
+  padding: 16px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+}
+.obsync-menu .popup-menu-item.obsync-container {
+  padding: 0;
+  spacing: 0;
+}
+.obsync-menu .popup-menu-item.obsync-container:hover,
+.obsync-menu .popup-menu-item.obsync-container:focus {
+  background-color: transparent;
+}
+.obsync-card {
+  width: 316px;
+  spacing: 14px;
+  font-family: "Inter", sans-serif;
+  color: #ece9f2;
+}
+
+.obsync-header { spacing: 12px; }
+.obsync-header-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background-color: #2a2140;
+}
+.obsync-title { font-size: 16px; font-weight: 600; color: #ece9f2; }
+.obsync-subtitle { font-size: 13px; color: #a39db0; }
+
+.obsync-badge {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 10px;
+}
+.obsync-badge-ok { color: #4ade80; background-color: #15281d; }
+.obsync-badge-progress { color: #c4b5fd; background-color: #2a2140; }
+.obsync-badge-warn { color: #fbbf24; background-color: #2b2311; }
+.obsync-badge-error { color: #fca5a5; background-color: #2e1517; }
+
+.obsync-section { spacing: 8px; }
+.obsync-row-label { font-size: 13px; color: #a39db0; }
+.obsync-row-label-strong { font-size: 13px; color: #ece9f2; }
+.obsync-row-value { font-size: 13px; font-weight: 600; color: #ece9f2; }
+.obsync-row-value-muted { font-size: 13px; color: #a39db0; }
+.obsync-small { font-size: 12px; color: #a39db0; }
+
+.obsync-trough {
+  height: 6px;
+  border-radius: 3px;
+  background-color: #2e2838;
+}
+.obsync-bar {
+  height: 6px;
+  border-radius: 3px;
+  background-color: #8b5cf6;
+}
+
+.obsync-buttons { spacing: 8px; }
+.obsync-button {
+  height: 44px;
+  border-radius: 12px;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 0 16px;
+}
+.obsync-button-primary { background-color: #7c3aed; color: #ffffff; }
+.obsync-button-primary:hover { background-color: #8b4cf0; }
+.obsync-button-primary:active { background-color: #6d2fd6; }
+.obsync-button-busy,
+.obsync-button-busy:hover { background-color: #3a2d55; color: #c9bfe0; }
+.obsync-button-secondary {
+  background-color: #241f2e;
+  border: 1px solid #3d3550;
+  color: #ece9f2;
+}
+.obsync-button-secondary:hover { background-color: #2d2739; }
+.obsync-button-secondary:active { background-color: #1f1a28; }
+.obsync-button-danger { background-color: #dc5a5a; color: #1a0b0c; font-weight: 700; }
+.obsync-button-danger:hover { background-color: #e36a6a; }
+.obsync-info-badge {
+  width: 24px;
+  height: 24px;
+  border-radius: 12px;
+  border: 2px solid #1a1622;
+  background-color: #3a2d55;
+  color: #ece9f2;
+  font-size: 12px;
+  font-weight: 700;
+}
+.obsync-info-badge:hover { background-color: #4a3a6b; }
+
+.obsync-alert {
+  border-radius: 12px;
+  padding: 12px;
+  font-size: 13px;
+}
+.obsync-alert-error { background-color: #241216; border: 1px solid #4a2026; color: #f3d4d6; }
+.obsync-alert-warn { background-color: #251d12; border: 1px solid #5c4418; color: #fde68a; }
+
+.obsync-confirm { spacing: 12px; padding: 4px 0; }
+.obsync-confirm-icon { color: #fbbf24; icon-size: 32px; }
+.obsync-confirm-title { font-size: 17px; font-weight: 700; color: #ece9f2; }
+
+.obsync-auto { padding: 4px 2px; }
+.obsync-auto-title { font-size: 14px; font-weight: 500; color: #ece9f2; }
+
+.obsync-switch {
+  width: 46px;
+  height: 26px;
+  border-radius: 13px;
+  background-color: #3d3550;
+}
+.obsync-switch-on { background-color: #7c3aed; }
+.obsync-switch-knob {
+  width: 20px;
+  height: 20px;
+  border-radius: 10px;
+  background-color: #ffffff;
+}
+
+.obsync-separator { height: 1px; background-color: #2e2838; }
+
+.obsync-links { spacing: 2px; }
+.obsync-link {
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  color: #ece9f2;
+  padding: 9px 8px;
+  border-radius: 8px;
+}
+.obsync-link:hover, .obsync-link:focus { background-color: #241f2e; }
+
+/* ---------- "What Repair does" dialog ---------- */
+.obsync-dialog.modal-dialog {
+  background-color: #1a1622;
+  border: 1px solid #4c3f6b;
+  border-radius: 20px;
+  color: #ece9f2;
+  font-family: "Inter", sans-serif;
+}
+.obsync-dialog .modal-dialog-content-box { padding: 24px; spacing: 14px; }
+.obsync-dialog .modal-dialog-button-box {
+  background-color: #1a1622;
+  border-top-width: 0;
+  padding: 0 24px 24px 24px;
+}
+.obsync-dialog .modal-dialog-button {
+  background-color: #7c3aed;
+  color: #ffffff;
+  border-radius: 12px;
+  height: 44px;
+  font-weight: 600;
+}
+.obsync-dialog .modal-dialog-button:hover { background-color: #8b4cf0; }
+.obsync-dialog-content { width: 372px; spacing: 14px; }
+.obsync-dialog-title { font-size: 18px; font-weight: 700; color: #ece9f2; }
+.obsync-step { spacing: 10px; font-size: 14px; color: #ddd8e6; }
+.obsync-step-number { color: #a78bfa; font-weight: 700; }

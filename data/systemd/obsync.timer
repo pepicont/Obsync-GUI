@@ -1,0 +1,13 @@
+[Unit]
+Description=Obsync-GUI automatic sync
+Documentation=https://github.com/pepicont/Obsync-GUI
+
+[Timer]
+# First run shortly after login, then every N minutes after the last run.
+# The interval is changed from the app with a drop-in (obsync.timer.d/interval.conf).
+OnStartupSec=1min
+OnUnitActiveSec=5min
+Unit=obsync@sync.service
+
+[Install]
+WantedBy=timers.target

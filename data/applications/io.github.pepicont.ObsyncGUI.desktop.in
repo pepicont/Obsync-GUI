@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Obsync-GUI
+GenericName=Obsidian vault sync
+GenericName[es]=Sincronización de vaults de Obsidian
+Comment=Sync your Obsidian vaults with rclone bisync
+Comment[es]=Sincronizá tus vaults de Obsidian con rclone bisync
+Exec="@BINDIR@/obsync-gui"
+Icon=io.github.pepicont.ObsyncGUI
+Terminal=false
+Categories=Utility;GTK;
+Keywords=obsidian;sync;rclone;vault;drive;notes;
+StartupNotify=true
+DBusActivatable=false

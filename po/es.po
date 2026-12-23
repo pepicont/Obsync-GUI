@@ -1,0 +1,1308 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Obsync-GUI\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-17 17:35-0300\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:198
+#: src/obsync_gui/fmt.py:41
+msgid "just now"
+msgstr "recién"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:200
+#: src/obsync_gui/fmt.py:43
+#, python-format, javascript-format
+msgid "%d min ago"
+msgid_plural "%d min ago"
+msgstr[0] "hace %d min"
+msgstr[1] "hace %d min"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:203
+#: src/obsync_gui/fmt.py:46
+#, python-format, javascript-format
+msgid "%d hour ago"
+msgid_plural "%d hours ago"
+msgstr[0] "hace %d hora"
+msgstr[1] "hace %d horas"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:205
+#: src/obsync_gui/fmt.py:48
+#, python-format, javascript-format
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] "hace %d día"
+msgstr[1] "hace %d días"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:212
+#, javascript-format
+msgid "today %s"
+msgstr "hoy %s"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:214
+#, javascript-format
+msgid "yesterday %s"
+msgstr "ayer %s"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:459
+#: extension/obsync-gui@pepicont.github.io/extension.js:997
+#: src/obsync_gui/dialogs.py:92 src/obsync_gui/window.py:142
+msgid "What Repair does"
+msgstr "Qué hace Reparar"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:462
+#: src/obsync_gui/dialogs.py:81
+msgid "Makes a backup copy of your vault."
+msgstr "Hace una copia de seguridad de tu vault."
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:463
+#: src/obsync_gui/dialogs.py:82
+msgid "Simulates and shows you what would change, without touching anything."
+msgstr "Simula y te muestra qué cambiaría, sin tocar nada."
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:464
+#: src/obsync_gui/dialogs.py:83
+msgid ""
+"If you confirm, it merges your computer and the cloud: whatever is only on "
+"one side is copied to the other and, if a note differs, the newest one wins."
+msgstr ""
+"Si confirmás, junta la computadora y la nube: lo que está en un solo lado se "
+"copia al otro y, si una nota es distinta, gana la más nueva."
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:472
+#: src/obsync_gui/dialogs.py:94 src/obsync_gui/dialogs.py:124
+msgid "Warning: notes you had deleted may reappear."
+msgstr "Atención: notas que habías borrado pueden reaparecer."
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:475
+#: src/obsync_gui/dialogs.py:96
+msgid "Got it"
+msgstr "Entendido"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:533
+#: extension/obsync-gui@pepicont.github.io/extension.js:746
+msgid "Obsidian vault"
+msgstr "Vault de Obsidian"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:549
+msgid "Automatic"
+msgstr "Automático"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:554
+#: src/obsync_gui/window.py:203
+msgid "Automatic sync"
+msgstr "Sincronización automática"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:562
+#: extension/obsync-gui@pepicont.github.io/extension.js:566
+#: src/obsync_gui/dialogs.py:515
+msgid "Only when something changes"
+msgstr "Solo cuando cambia algo"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:563
+msgid "Shortly after you stop editing"
+msgstr "Poco después de que dejás de editar"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:587
+#: extension/obsync-gui@pepicont.github.io/extension.js:835
+msgid "Open Obsync-GUI"
+msgstr "Abrir Obsync-GUI"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:588
+msgid "Open vault in Obsidian"
+msgstr "Abrir vault en Obsidian"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:589
+#: extension/obsync-gui@pepicont.github.io/extension.js:1008
+#: src/obsync_gui/window.py:321 src/obsync_gui/window.py:435
+msgid "View log"
+msgstr "Ver registro"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:591
+msgid "Hide this icon"
+msgstr "Ocultar este ícono"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:715
+msgid "Not configured"
+msgstr "Sin configurar"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:718
+msgid "Local folder"
+msgstr "Carpeta local"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:759
+msgid "Setup"
+msgstr "Configurar"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:765
+msgid "Checking"
+msgstr "Chequeando"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:769
+msgid "Comparing"
+msgstr "Comparando"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:771
+msgid "Conflict"
+msgstr "Conflicto"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:772
+msgid "Offline"
+msgstr "Sin conexión"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:773
+msgid "Paused"
+msgstr "En pausa"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:774
+msgid "Error"
+msgstr "Error"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:775
+msgid "Stopped"
+msgstr "Detenido"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:776
+msgid "Synced"
+msgstr "Sincronizado"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:784
+#: extension/obsync-gui@pepicont.github.io/extension.js:788
+#, javascript-format
+msgid "Every %d minute"
+msgid_plural "Every %d minutes"
+msgstr[0] "Cada %d minuto"
+msgstr[1] "Cada %d minutos"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:789
+#: src/obsync_gui/window.py:460
+msgid "Off: syncing when you make changes"
+msgstr "Apagado: sincroniza cuando hacés cambios"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:790
+msgid "Off: only when you press Sync now"
+msgstr "Apagado: solo al tocar Sincronizar ahora"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:832
+msgid ""
+"Obsync-GUI is not set up yet. Open the app to choose your vault and remote."
+msgstr ""
+"Obsync-GUI todavía no está configurado. Abrí la app para elegir tu vault y "
+"el remoto."
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:846
+msgid "Last sync"
+msgstr "Última sincronización"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:859
+#: src/obsync_gui/window.py:133 src/obsync_gui/window.py:288
+msgid "Sync now"
+msgstr "Sincronizar ahora"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:860
+#: extension/obsync-gui@pepicont.github.io/extension.js:898
+#: src/obsync_gui/window.py:151 src/obsync_gui/window.py:292
+msgid "Check"
+msgstr "Chequear"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:876
+#: extension/obsync-gui@pepicont.github.io/extension.js:1019
+msgid "never"
+msgstr "nunca"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:878
+#: src/obsync_gui/window.py:391
+msgid "No pending changes"
+msgstr "Sin cambios pendientes"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:883
+#: src/obsync_gui/window.py:388
+msgid "Check: computer and cloud are identical"
+msgstr "Chequeo: la computadora y la nube están iguales"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:884
+#: src/obsync_gui/fmt.py:98 src/obsync_gui/window.py:390
+#, python-format, javascript-format
+msgid "Check: %d difference"
+msgid_plural "Check: %d differences"
+msgstr[0] "Chequeo: %d diferencia"
+msgstr[1] "Chequeo: %d diferencias"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:889
+msgid "next one now"
+msgstr "la próxima ya"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:890
+#, javascript-format
+msgid "next in %d min"
+msgid_plural "next in %d min"
+msgstr[0] "próxima en %d min"
+msgstr[1] "próxima en %d min"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:892
+msgid "syncs on changes"
+msgstr "sincroniza al haber cambios"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:892
+msgid "automatic sync off"
+msgstr "automático apagado"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:905
+#, javascript-format
+msgid "“%s” was edited in both places. The other version was kept as %s."
+msgstr "“%s” se editó en los dos lados. La otra versión quedó como %s."
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:907
+#, javascript-format
+msgid "There is %d note in conflict."
+msgid_plural "There are %d notes in conflict."
+msgstr[0] "Hay %d nota en conflicto."
+msgstr[1] "Hay %d notas en conflicto."
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:910
+msgid "View"
+msgstr "Ver"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:914
+msgid ""
+"No connection to the cloud. It will retry on the next sync; nothing was "
+"touched."
+msgstr ""
+"Sin conexión con la nube. Se reintenta en la próxima sincronización; no se "
+"tocó nada."
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:919
+msgid ""
+"You cancelled the mass delete, so sync is paused. Restore the notes, or sync "
+"again to be asked once more."
+msgstr ""
+"Cancelaste el borrado masivo, así que la sincronización está en pausa. "
+"Recuperá las notas o sincronizá de nuevo para que te vuelva a preguntar."
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:920
+#, javascript-format
+msgid "The last sync failed: %s"
+msgstr "Falló la última sincronización: %s"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:920
+#: src/obsync_gui/window.py:434
+msgid "unknown error"
+msgstr "error desconocido"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:940
+#: src/obsync_gui/window.py:337 src/obsync_gui/window.py:338
+msgid "Checking…"
+msgstr "Chequeando…"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:941
+#: src/obsync_gui/window.py:340 src/obsync_gui/window.py:341
+msgid "Repairing…"
+msgstr "Reparando…"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:941
+#: src/obsync_gui/window.py:343 src/obsync_gui/window.py:344
+msgid "Syncing…"
+msgstr "Sincronizando…"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:944
+#: extension/obsync-gui@pepicont.github.io/extension.js:1036
+#: src/obsync_gui/dialogs.py:126 src/obsync_gui/dialogs.py:268
+#: src/obsync_gui/dialogs.py:301 src/obsync_gui/window.py:346
+#: src/obsync_gui/window.py:546
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:958
+#: src/obsync_gui/fmt.py:56
+#, python-format, javascript-format
+msgid "%d s"
+msgstr "%d s"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:959
+#: src/obsync_gui/fmt.py:57
+#, python-format, javascript-format
+msgid "%d min %d s"
+msgstr "%d min %d s"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:962
+#: src/obsync_gui/window.py:359
+#, python-format, javascript-format
+msgid "Transferring %d of %d"
+msgstr "Transfiriendo %d de %d"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:964
+#: src/obsync_gui/window.py:359
+msgid "Transferring"
+msgstr "Transfiriendo"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:971
+#: src/obsync_gui/window.py:367
+msgid "Comparing contents"
+msgstr "Comparando contenido"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:972
+#: src/obsync_gui/window.py:366
+msgid "Backing up the vault"
+msgstr "Copiando el vault"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:972
+#: src/obsync_gui/window.py:367
+msgid "Comparing folders"
+msgstr "Comparando carpetas"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:976
+#: src/obsync_gui/window.py:371
+msgid "While comparing folders, the bar moves without a percentage."
+msgstr "Mientras compara carpetas, la barra se mueve sin porcentaje."
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:984
+#: src/obsync_gui/window.py:314
+msgid ""
+"The record of the last sync was lost, so it cannot know what you deleted. "
+"Nothing was touched."
+msgstr ""
+"Se perdió el registro de la última sincronización, así que no puede saber "
+"qué borraste. No se tocó nada."
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:986
+msgid "Last good sync"
+msgstr "Última correcta"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:991
+#: src/obsync_gui/window.py:137
+msgid "Repair…"
+msgstr "Reparar…"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:1013
+#: src/obsync_gui/window.py:322
+msgid "First it backs up the vault and shows you what would change."
+msgstr "Antes copia el vault y te muestra qué cambiaría."
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:1037
+#: src/obsync_gui/dialogs.py:302
+msgid "Yes, delete"
+msgstr "Sí, borrar"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:1045
+#: extension/obsync-gui@pepicont.github.io/extension.js:1166
+#: src/obsync_gui/dialogs.py:288 src/obsync_gui/window.py:410
+#, python-format, javascript-format
+msgid "Delete %d of %d notes?"
+msgstr "¿Borrar %d de %d notas?"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:1047
+#: src/obsync_gui/dialogs.py:290
+#, python-format, javascript-format
+msgid ""
+"It's more than %d %% of the vault. If you didn't do it, cancel: nothing will "
+"be touched."
+msgstr ""
+"Es más del %d %% del vault. Si no lo hiciste vos, cancelá: no se va a tocar "
+"nada."
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:1086
+msgid "Top bar icon hidden"
+msgstr "Ícono de la barra oculto"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:1087
+msgid ""
+"Turn it back on in Obsync-GUI, under Preferences. Syncing and notifications "
+"go on."
+msgstr ""
+"Volvé a mostrarlo en Obsync-GUI, en Preferencias. La sincronización y las "
+"notificaciones siguen."
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:1090
+#: extension/obsync-gui@pepicont.github.io/extension.js:1170
+msgid "Sync error"
+msgstr "Error de sincronización"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:1152
+#: src/obsync_gui/fmt.py:112
+#, python-format, javascript-format
+msgid "Conflict in %s"
+msgstr "Conflicto en %s"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:1153
+#, javascript-format
+msgid "The other version was saved as %s"
+msgstr "Se guardó la otra versión como %s"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:1155
+#: src/obsync_gui/window.py:417
+#, python-format, javascript-format
+msgid "%d note in conflict"
+msgid_plural "%d notes in conflict"
+msgstr[0] "%d nota en conflicto"
+msgstr[1] "%d notas en conflicto"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:1156
+#: src/obsync_gui/window.py:421
+msgid "The other versions were saved with “conflict” in their name."
+msgstr "Las otras versiones se guardaron con “conflict” en el nombre."
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:1162
+msgid "Sync stopped: it needs a repair"
+msgstr "Sincronización detenida: hace falta reparar"
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:1163
+msgid "Nothing was touched. Open Obsync-GUI and use Repair."
+msgstr "No se tocó nada. Abrí Obsync-GUI y usá Reparar."
+
+#: extension/obsync-gui@pepicont.github.io/extension.js:1167
+#: src/obsync_gui/window.py:411
+msgid "Sync is paused until you confirm or cancel."
+msgstr "La sincronización está en pausa hasta que confirmes o canceles."
+
+#: src/obsync_gui/app.py:26
+#, python-format
+msgid "Open a page: %s"
+msgstr "Abrir una página: %s"
+
+#: src/obsync_gui/dialogs.py:36 src/obsync_gui/dialogs.py:150
+msgid "Close"
+msgstr "Cerrar"
+
+#: src/obsync_gui/dialogs.py:66
+#, python-format
+msgid "… and %d more"
+msgstr "… y %d más"
+
+#: src/obsync_gui/dialogs.py:103
+msgid "First sync"
+msgstr "Primera sincronización"
+
+#: src/obsync_gui/dialogs.py:103
+msgid "Repair sync"
+msgstr "Reparar sincronización"
+
+#: src/obsync_gui/dialogs.py:121
+msgid ""
+"Before the first sync, Obsync-GUI joins your computer and the cloud once. "
+"Nothing changes until you confirm."
+msgstr ""
+"Antes de la primera sincronización, Obsync-GUI junta una vez la computadora "
+"y la nube. No cambia nada hasta que confirmes."
+
+#: src/obsync_gui/dialogs.py:127
+msgid "Back up and simulate"
+msgstr "Copiar y simular"
+
+#: src/obsync_gui/dialogs.py:159 src/obsync_gui/dialogs.py:198
+msgid "Backing up the vault…"
+msgstr "Haciendo la copia del vault…"
+
+#: src/obsync_gui/dialogs.py:165
+msgid "Joining your computer and the cloud…"
+msgstr "Juntando la computadora y la nube…"
+
+#: src/obsync_gui/dialogs.py:168
+#, python-format
+msgid "It could not start (%s). Run the simulation again."
+msgstr "No pudo arrancar (%s). Corré la simulación de nuevo."
+
+#: src/obsync_gui/dialogs.py:172
+msgid "You can close this window: it keeps going in the background."
+msgstr "Podés cerrar esta ventana: sigue en segundo plano."
+
+#: src/obsync_gui/dialogs.py:200
+msgid "Simulating, without touching anything…"
+msgstr "Simulando, sin tocar nada…"
+
+#: src/obsync_gui/dialogs.py:214
+#, python-format
+msgid "The simulation failed: %s"
+msgstr "La simulación falló: %s"
+
+#: src/obsync_gui/dialogs.py:219
+msgid "Done. From now on it syncs normally."
+msgstr "Terminado. Desde ahora sincroniza normalmente."
+
+#: src/obsync_gui/dialogs.py:220
+msgid "Repaired. From now on it syncs normally."
+msgstr "Reparado. Desde ahora sincroniza normalmente."
+
+#: src/obsync_gui/dialogs.py:223
+#, python-format
+msgid "The repair failed: %s"
+msgstr "La reparación falló: %s"
+
+#: src/obsync_gui/dialogs.py:235
+msgid ""
+"Nothing is copied or overwritten: both sides are already identical. It only "
+"saves the starting point."
+msgstr ""
+"No se copia ni se sobrescribe nada: los dos lados ya son iguales. Solo guarda el "
+"punto de partida."
+
+#: src/obsync_gui/dialogs.py:240
+#, python-format
+msgid "%d file from the cloud to your computer"
+msgid_plural "%d files from the cloud to your computer"
+msgstr[0] "%d archivo de la nube a la computadora"
+msgstr[1] "%d archivos de la nube a la computadora"
+
+#: src/obsync_gui/dialogs.py:242 src/obsync_gui/dialogs.py:247
+#, python-format
+msgid "%d overwrites a version"
+msgid_plural "%d overwrite a version"
+msgstr[0] "%d sobrescribe una versión"
+msgstr[1] "%d sobrescriben una versión"
+
+#: src/obsync_gui/dialogs.py:245
+#, python-format
+msgid "%d file from your computer to the cloud"
+msgid_plural "%d files from your computer to the cloud"
+msgstr[0] "%d archivo de la computadora a la nube"
+msgstr[1] "%d archivos de la computadora a la nube"
+
+#: src/obsync_gui/dialogs.py:250
+msgid "Overwritten on your computer (the cloud one is newer)"
+msgstr "Se sobrescriben en la computadora (la de la nube es más nueva)"
+
+#: src/obsync_gui/dialogs.py:253
+msgid "Overwritten in the cloud (yours is newer)"
+msgstr "Se sobrescriben en la nube (la tuya es más nueva)"
+
+#: src/obsync_gui/dialogs.py:255
+msgid "Will be created on your computer"
+msgstr "Se crean en la computadora"
+
+#: src/obsync_gui/dialogs.py:257
+msgid "Will be created in the cloud"
+msgstr "Se crean en la nube"
+
+#: src/obsync_gui/dialogs.py:259
+msgid ""
+"The cloud list could not be read, so overwrites in the cloud are not listed."
+msgstr ""
+"No se pudo leer la lista de la nube, así que no se muestran los archivos que "
+"se sobrescriben allá."
+
+#: src/obsync_gui/dialogs.py:262
+#, python-format
+msgid "Backup: %s"
+msgstr "Copia: %s"
+
+#: src/obsync_gui/dialogs.py:264 src/obsync_gui/dialogs.py:583
+msgid "Open folder"
+msgstr "Abrir carpeta"
+
+#: src/obsync_gui/dialogs.py:269
+msgid "Start syncing"
+msgstr "Empezar a sincronizar"
+
+#: src/obsync_gui/dialogs.py:269
+msgid "Repair now"
+msgstr "Reparar ahora"
+
+#: src/obsync_gui/dialogs.py:280
+msgid "Mass delete"
+msgstr "Borrado masivo"
+
+#: src/obsync_gui/dialogs.py:296
+msgid "Deleted on your computer → will be deleted in the cloud"
+msgstr "Borradas en la computadora → se borran en la nube"
+
+#: src/obsync_gui/dialogs.py:298
+msgid "Deleted in the cloud → will be deleted on your computer"
+msgstr "Borradas en la nube → se borran en la computadora"
+
+#: src/obsync_gui/dialogs.py:299
+msgid "Deleted files go to the cloud's trash."
+msgstr "Lo borrado va a la papelera de la nube."
+
+#: src/obsync_gui/dialogs.py:320
+msgid "Notes in conflict"
+msgstr "Notas en conflicto"
+
+#: src/obsync_gui/dialogs.py:322
+msgid ""
+"These notes were edited on two devices. The newest version kept the original "
+"name; the other one was saved as “.conflict”. Compare them, copy what you "
+"want to keep into the original and delete the copy."
+msgstr ""
+"Estas notas se editaron en dos dispositivos. La versión más nueva quedó con "
+"el nombre original y la otra se guardó como “.conflict”. Comparalas, pasá a "
+"la original lo que quieras conservar y borrá la copia."
+
+#: src/obsync_gui/dialogs.py:328
+msgid "Open vault folder"
+msgstr "Abrir carpeta del vault"
+
+#: src/obsync_gui/dialogs.py:348
+msgid "No conflicts left."
+msgstr "No quedan conflictos."
+
+#: src/obsync_gui/dialogs.py:354
+#, python-format
+msgid "original: %s"
+msgstr "original: %s"
+
+#: src/obsync_gui/dialogs.py:359
+msgid "Original"
+msgstr "Original"
+
+#: src/obsync_gui/dialogs.py:361
+msgid "Other version"
+msgstr "Otra versión"
+
+#: src/obsync_gui/dialogs.py:368
+msgid "Log"
+msgstr "Registro"
+
+#: src/obsync_gui/dialogs.py:374
+msgid "Open log files folder"
+msgstr "Abrir carpeta de registros"
+
+#: src/obsync_gui/dialogs.py:390 src/obsync_gui/window.py:479
+msgid "No activity yet"
+msgstr "Todavía no hay actividad"
+
+#: src/obsync_gui/dialogs.py:409
+#, python-format
+msgid "Last error: %s"
+msgstr "Último error: %s"
+
+#: src/obsync_gui/dialogs.py:413
+msgid "Sync now and wait until it finishes"
+msgstr "Sincroniza ahora y espera a que termine"
+
+#: src/obsync_gui/dialogs.py:414
+msgid "Compare computer and cloud without changing anything"
+msgstr "Compara la computadora con la nube sin cambiar nada"
+
+#: src/obsync_gui/dialogs.py:415
+msgid "Show the current state (last sync, conflicts, errors)"
+msgstr "Muestra el estado actual (última sincronización, conflictos, errores)"
+
+#: src/obsync_gui/dialogs.py:416
+msgid "Empty the activity list and the log files"
+msgstr "Vacía la lista de actividad y los archivos de registro"
+
+#: src/obsync_gui/dialogs.py:417
+msgid "Back up and simulate a repair"
+msgstr "Hace la copia y simula una reparación"
+
+#: src/obsync_gui/dialogs.py:418
+msgid "Repair for real (only after the simulation)"
+msgstr "Repara de verdad (solo después de la simulación)"
+
+#: src/obsync_gui/dialogs.py:419
+msgid "Confirm a pending mass delete"
+msgstr "Confirma un borrado masivo pendiente"
+
+#: src/obsync_gui/dialogs.py:420
+msgid "Cancel a pending mass delete"
+msgstr "Cancela un borrado masivo pendiente"
+
+#: src/obsync_gui/dialogs.py:421
+msgid "Turn automatic sync on (off: obsync auto off)"
+msgstr "Prende la sincronización automática (para apagarla: obsync auto off)"
+
+#: src/obsync_gui/dialogs.py:422
+msgid "Sync only when something changes (off: obsync on-change off)"
+msgstr "Sincroniza solo cuando cambia algo (apagar: obsync on-change off)"
+
+#: src/obsync_gui/dialogs.py:423
+msgid "Hide the top bar icon (show it again: obsync icon on)"
+msgstr "Oculta el ícono de la barra (para mostrarlo: obsync icon on)"
+
+#: src/obsync_gui/dialogs.py:424
+msgid "Sync every 5, 15 or 30 minutes"
+msgstr "Sincroniza cada 5, 15 o 30 minutos"
+
+#: src/obsync_gui/dialogs.py:425
+msgid "Ask systemd to run an action in the background, like the buttons do"
+msgstr ""
+"Le pide a systemd que corra una acción en segundo plano, como los botones"
+
+#: src/obsync_gui/dialogs.py:426
+msgid "Show the help"
+msgstr "Muestra la ayuda"
+
+#: src/obsync_gui/dialogs.py:432 src/obsync_gui/window.py:59
+#: src/obsync_gui/window.py:190
+msgid "Internal commands"
+msgstr "Comandos internos"
+
+#: src/obsync_gui/dialogs.py:433
+msgid ""
+"They work from any terminal, even with the app closed. The same safety rules "
+"apply: never two syncs at once, and Repair needs its simulation first."
+msgstr ""
+"Funcionan desde cualquier terminal, aunque la app esté cerrada. Valen las "
+"mismas reglas de seguridad: nunca dos sincronizaciones a la vez, y Reparar "
+"necesita antes su simulación."
+
+#: src/obsync_gui/dialogs.py:445
+msgid "Copy"
+msgstr "Copiar"
+
+#: src/obsync_gui/dialogs.py:499 src/obsync_gui/window.py:58
+msgid "Preferences"
+msgstr "Preferencias"
+
+#: src/obsync_gui/dialogs.py:503 src/obsync_gui/dialogs.py:507
+msgid "Language"
+msgstr "Idioma"
+
+#: src/obsync_gui/dialogs.py:506
+msgid "Same as the system"
+msgstr "El mismo del sistema"
+
+#: src/obsync_gui/dialogs.py:507
+msgid "Applies when the app is reopened"
+msgstr "Se aplica al volver a abrir la app"
+
+#: src/obsync_gui/dialogs.py:513
+msgid "When to sync"
+msgstr "Cuándo sincronizar"
+
+#: src/obsync_gui/dialogs.py:516
+msgid ""
+"Shortly after you edit and when you log in, instead of every few minutes. "
+"Turns automatic sync off."
+msgstr ""
+"Poco después de que editás y al iniciar sesión, en vez de cada tantos "
+"minutos. Apaga la sincronización automática."
+
+#: src/obsync_gui/dialogs.py:524 src/obsync_gui/window.py:526
+#, python-format
+msgid "Could not change automatic sync: %s"
+msgstr "No se pudo cambiar la sincronización automática: %s"
+
+#: src/obsync_gui/dialogs.py:531
+msgid "Safety"
+msgstr "Seguridad"
+
+#: src/obsync_gui/dialogs.py:532
+msgid "Ask before deleting more than"
+msgstr "Preguntar antes de borrar más del"
+
+#: src/obsync_gui/dialogs.py:532
+msgid "Percentage of the vault (--max-delete)"
+msgstr "Porcentaje del vault (--max-delete)"
+
+#: src/obsync_gui/dialogs.py:537
+msgid "Top bar"
+msgstr "Barra superior"
+
+#: src/obsync_gui/dialogs.py:540
+msgid "Show the icon in the top bar"
+msgstr "Mostrar el ícono en la barra superior"
+
+#: src/obsync_gui/dialogs.py:541
+msgid "Syncing and notifications go on without it"
+msgstr "La sincronización y las notificaciones siguen sin él"
+
+#: src/obsync_gui/dialogs.py:542
+msgid "The GNOME extension is not installed"
+msgstr "La extensión de GNOME no está instalada"
+
+#: src/obsync_gui/dialogs.py:549
+msgid "What to sync"
+msgstr "Qué sincronizar"
+
+#: src/obsync_gui/dialogs.py:550 src/obsync_gui/wizard.py:113
+msgid "Sync the .obsidian folder"
+msgstr "Sincronizar la carpeta .obsidian"
+
+#: src/obsync_gui/dialogs.py:551
+msgid "Plugins, theme and settings. Changing it requires a Repair."
+msgstr "Plugins, tema y ajustes. Cambiarlo exige Reparar."
+
+#: src/obsync_gui/dialogs.py:560
+msgid "Periodic backups"
+msgstr "Copias periódicas"
+
+#: src/obsync_gui/dialogs.py:561
+msgid ""
+"A copy of the vault (.tar.gz) before a sync, every few days. The last 3 are "
+"kept."
+msgstr ""
+"Una copia del vault (.tar.gz) antes de sincronizar, cada tantos días. Se "
+"guardan las últimas 3."
+
+#: src/obsync_gui/dialogs.py:563
+msgid "Make periodic backups"
+msgstr "Hacer copias periódicas"
+
+#: src/obsync_gui/dialogs.py:568 src/obsync_gui/window.py:215
+msgid "Every"
+msgstr "Cada"
+
+#: src/obsync_gui/dialogs.py:568
+msgid "Days between backups"
+msgstr "Días entre una copia y otra"
+
+#: src/obsync_gui/dialogs.py:568
+msgid "days"
+msgstr "días"
+
+#: src/obsync_gui/dialogs.py:576
+msgid "Backups folder"
+msgstr "Carpeta de copias"
+
+#: src/obsync_gui/dialogs.py:578 src/obsync_gui/wizard.py:80
+msgid "Choose…"
+msgstr "Elegir…"
+
+#: src/obsync_gui/dialogs.py:594
+msgid "Choose the backups folder"
+msgstr "Elegí la carpeta de copias"
+
+#: src/obsync_gui/dialogs.py:609
+msgid ""
+"The backups folder can't be inside the vault: it would be uploaded to the "
+"cloud."
+msgstr ""
+"La carpeta de copias no puede estar dentro del vault: se subiría a la nube."
+
+#: src/obsync_gui/dialogs.py:653
+msgid "The filters changed: the next sync will ask for a Repair."
+msgstr "Cambiaron los filtros: la próxima sincronización va a pedir Reparar."
+
+#: src/obsync_gui/dialogs.py:655
+msgid "The language changes when the app is reopened."
+msgstr "El idioma cambia al volver a abrir la app."
+
+#: src/obsync_gui/dialogs.py:656
+msgid "Reopen now"
+msgstr "Reabrir ahora"
+
+#: src/obsync_gui/fmt.py:32
+#, python-format
+msgid "today at %s"
+msgstr "hoy a las %s"
+
+#: src/obsync_gui/fmt.py:34
+#, python-format
+msgid "yesterday at %s"
+msgstr "ayer a las %s"
+
+#: src/obsync_gui/fmt.py:73
+#, python-format
+msgid "%d note"
+msgid_plural "%d notes"
+msgstr[0] "%d nota"
+msgstr[1] "%d notas"
+
+#: src/obsync_gui/fmt.py:75
+#, python-format
+msgid "%d photo"
+msgid_plural "%d photos"
+msgstr[0] "%d foto"
+msgstr[1] "%d fotos"
+
+#: src/obsync_gui/fmt.py:77
+#, python-format
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d archivo"
+msgstr[1] "%d archivos"
+
+#: src/obsync_gui/fmt.py:80
+#, python-format
+msgid "%s and %s"
+msgstr "%s y %s"
+
+#. TRANSLATORS: %s is a list like "3 notes and 2 photos"
+#: src/obsync_gui/fmt.py:84
+#, python-format
+msgid "%s uploaded"
+msgid_plural "%s uploaded"
+msgstr[0] "Se subió %s"
+msgstr[1] "Se subieron %s"
+
+#: src/obsync_gui/fmt.py:85
+#, python-format
+msgid "%s downloaded"
+msgid_plural "%s downloaded"
+msgstr[0] "Se bajó %s"
+msgstr[1] "Se bajaron %s"
+
+#: src/obsync_gui/fmt.py:95
+msgid "Check: identical"
+msgstr "Chequeo: iguales"
+
+#: src/obsync_gui/fmt.py:99
+msgid "Check failed"
+msgstr "El chequeo falló"
+
+#: src/obsync_gui/fmt.py:101
+msgid "Periodic backup"
+msgstr "Copia periódica"
+
+#: src/obsync_gui/fmt.py:101
+msgid "Periodic backup failed"
+msgstr "Falló la copia periódica"
+
+#: src/obsync_gui/fmt.py:103
+msgid "Repair simulation"
+msgstr "Simulación de Reparar"
+
+#: src/obsync_gui/fmt.py:103
+msgid "Repair simulation failed"
+msgstr "Falló la simulación de Reparar"
+
+#: src/obsync_gui/fmt.py:105
+msgid "Repair finished"
+msgstr "Reparación terminada"
+
+#: src/obsync_gui/fmt.py:105
+msgid "Repair failed"
+msgstr "Falló la reparación"
+
+#: src/obsync_gui/fmt.py:107
+msgid "Cancelled"
+msgstr "Cancelado"
+
+#: src/obsync_gui/fmt.py:113
+#, python-format
+msgid "%d conflict"
+msgid_plural "%d conflicts"
+msgstr[0] "%d conflicto"
+msgstr[1] "%d conflictos"
+
+#: src/obsync_gui/fmt.py:119
+msgid "Mass delete applied"
+msgstr "Borrado masivo aplicado"
+
+#: src/obsync_gui/fmt.py:120
+msgid "No changes"
+msgstr "Sin cambios"
+
+#: src/obsync_gui/fmt.py:122
+msgid "No connection, will retry"
+msgstr "Sin conexión, se reintenta"
+
+#: src/obsync_gui/fmt.py:124
+msgid "Stopped: needs a repair"
+msgstr "Frenado: necesita reparar"
+
+#: src/obsync_gui/fmt.py:126
+msgid "Mass delete held back"
+msgstr "Borrado masivo frenado"
+
+#: src/obsync_gui/fmt.py:127
+#, python-format
+msgid "Error: %s"
+msgstr "Error: %s"
+
+#: src/obsync_gui/fmt.py:127
+msgid "unknown"
+msgstr "desconocido"
+
+#: src/obsync_gui/window.py:60
+msgid "About Obsync-GUI"
+msgstr "Acerca de Obsync-GUI"
+
+#: src/obsync_gui/window.py:67
+msgid "Menu"
+msgstr "Menú"
+
+#: src/obsync_gui/window.py:169 src/obsync_gui/window.py:422
+msgid "Open"
+msgstr "Abrir"
+
+#: src/obsync_gui/window.py:180
+msgid "Vault"
+msgstr "Vault"
+
+#: src/obsync_gui/window.py:181 src/obsync_gui/window.py:450
+#: src/obsync_gui/wizard.py:101
+msgid "Remote"
+msgstr "Remoto"
+
+#: src/obsync_gui/window.py:195
+msgid "or use <tt>obsync --help</tt> to see the commands in the terminal"
+msgstr "o usá <tt>obsync --help</tt> para ver los comandos en la terminal"
+
+#: src/obsync_gui/window.py:204 src/obsync_gui/window.py:461
+msgid "Also when you log in"
+msgstr "También al iniciar sesión"
+
+#: src/obsync_gui/window.py:213
+#, python-format
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] "%d minuto"
+msgstr[1] "%d minutos"
+
+#: src/obsync_gui/window.py:223
+msgid "Activity"
+msgstr "Actividad"
+
+#: src/obsync_gui/window.py:224
+msgid "Clear log"
+msgstr "Vaciar registro"
+
+#: src/obsync_gui/window.py:229
+msgid "View full log"
+msgstr "Ver registro completo"
+
+#: src/obsync_gui/window.py:275
+#, python-format
+msgid "Last time %s · took %s"
+msgstr "Última vez %s · tardó %s"
+
+#: src/obsync_gui/window.py:276
+msgid "Not synced yet"
+msgstr "Todavía no se sincronizó"
+
+#: src/obsync_gui/window.py:301 src/obsync_gui/window.py:302
+#: src/obsync_gui/window.py:308
+msgid "All synced"
+msgstr "Todo sincronizado"
+
+#: src/obsync_gui/window.py:303
+msgid "No connection"
+msgstr "Sin conexión"
+
+#: src/obsync_gui/window.py:304
+msgid "Sync failed"
+msgstr "Falló la sincronización"
+
+#: src/obsync_gui/window.py:305
+msgid "Needs a repair"
+msgstr "Necesita reparar"
+
+#: src/obsync_gui/window.py:306 src/obsync_gui/window.py:329
+msgid "Sync paused"
+msgstr "Sincronización en pausa"
+
+#: src/obsync_gui/window.py:324
+#, python-format
+msgid "Last good sync: %s"
+msgstr "Última sincronización buena: %s"
+
+#: src/obsync_gui/window.py:325
+msgid "Never synced"
+msgstr "Nunca se sincronizó"
+
+#: src/obsync_gui/window.py:332
+msgid "It will retry on the next sync. Nothing was touched."
+msgstr "Se reintenta en la próxima sincronización. No se tocó nada."
+
+#: src/obsync_gui/window.py:358
+#, python-format
+msgid "%d %% · %s"
+msgstr "%d %% · %s"
+
+#: src/obsync_gui/window.py:396
+msgid "Syncs when you make changes"
+msgstr "Sincroniza cuando hacés cambios"
+
+#: src/obsync_gui/window.py:396
+msgid "Automatic sync off"
+msgstr "Sincronización automática apagada"
+
+#: src/obsync_gui/window.py:399
+msgid "Next one now"
+msgstr "La próxima, ahora"
+
+#: src/obsync_gui/window.py:399
+#, python-format
+msgid "Next in %d min"
+msgid_plural "Next in %d min"
+msgstr[0] "Próxima en %d min"
+msgstr[1] "Próxima en %d min"
+
+#: src/obsync_gui/window.py:412
+msgid "Review"
+msgstr "Revisar"
+
+#: src/obsync_gui/window.py:419
+#, python-format
+msgid "%s — you edited it on two devices"
+msgstr "%s — la editaste en dos dispositivos"
+
+#: src/obsync_gui/window.py:430
+msgid "You cancelled the mass delete"
+msgstr "Cancelaste el borrado masivo"
+
+#: src/obsync_gui/window.py:431
+msgid "Restore the notes, or sync again to be asked once more."
+msgstr ""
+"Recuperá las notas, o sincronizá de nuevo para que te vuelva a preguntar."
+
+#: src/obsync_gui/window.py:433
+msgid "The last sync failed"
+msgstr "Falló la última sincronización"
+
+#: src/obsync_gui/window.py:464
+msgid "Available after installing with install.sh"
+msgstr "Disponible después de instalar con install.sh"
+
+#: src/obsync_gui/window.py:502
+msgid "Not allowed right now: check the state and try again."
+msgstr "Ahora no se puede: revisá el estado y probá de nuevo."
+
+#: src/obsync_gui/window.py:504
+#, python-format
+msgid "Could not start: %s"
+msgstr "No pudo arrancar: %s"
+
+#: src/obsync_gui/window.py:537
+#, python-format
+msgid "Could not change the interval: %s"
+msgstr "No se pudo cambiar el intervalo: %s"
+
+#: src/obsync_gui/window.py:542
+msgid "Clear the log?"
+msgstr "¿Vaciar el registro?"
+
+#: src/obsync_gui/window.py:543
+msgid ""
+"It deletes the activity list and the log files of past syncs. Your notes, "
+"the backups and the current state are not touched."
+msgstr ""
+"Borra la lista de actividad y los archivos de registro de las "
+"sincronizaciones anteriores. No toca tus notas, las copias de seguridad ni "
+"el estado actual."
+
+#: src/obsync_gui/window.py:547
+msgid "Clear"
+msgstr "Vaciar"
+
+#: src/obsync_gui/window.py:558
+msgid "Log cleared"
+msgstr "Registro vaciado"
+
+#: src/obsync_gui/window.py:560
+msgid "It can't be cleared while a sync is running."
+msgstr "No se puede vaciar mientras hay una sincronización en curso."
+
+#: src/obsync_gui/window.py:561
+#, python-format
+msgid "Could not clear the log: %s"
+msgstr "No se pudo vaciar el registro: %s"
+
+#: src/obsync_gui/window.py:616
+msgid "Sync your Obsidian vaults with rclone bisync."
+msgstr "Sincronizá tus vaults de Obsidian con rclone bisync."
+
+#: src/obsync_gui/wizard.py:31
+msgid "Welcome to Obsync-GUI"
+msgstr "Te damos la bienvenida a Obsync-GUI"
+
+#: src/obsync_gui/wizard.py:32
+msgid "Let's set up your vault in three steps."
+msgstr "Configuremos tu vault en tres pasos."
+
+#: src/obsync_gui/wizard.py:57
+msgid "1. rclone"
+msgstr "1. rclone"
+
+#: src/obsync_gui/wizard.py:58
+msgid ""
+"Obsync-GUI uses rclone to copy your notes to the cloud (Google Drive, "
+"OneDrive, Dropbox, an SFTP server…)."
+msgstr ""
+"Obsync-GUI usa rclone para copiar tus notas a la nube (Google Drive, "
+"OneDrive, Dropbox, un servidor SFTP…)."
+
+#: src/obsync_gui/wizard.py:65
+msgid "Check again"
+msgstr "Volver a revisar"
+
+#: src/obsync_gui/wizard.py:67 src/obsync_gui/wizard.py:87
+msgid "Next"
+msgstr "Siguiente"
+
+#: src/obsync_gui/wizard.py:74
+msgid "2. Your vault"
+msgstr "2. Tu vault"
+
+#: src/obsync_gui/wizard.py:75
+msgid "Choose the folder of your Obsidian vault on this computer."
+msgstr "Elegí la carpeta de tu vault de Obsidian en esta computadora."
+
+#: src/obsync_gui/wizard.py:78
+msgid "No folder selected"
+msgstr "Ninguna carpeta elegida"
+
+#: src/obsync_gui/wizard.py:86 src/obsync_gui/wizard.py:122
+msgid "Back"
+msgstr "Atrás"
+
+#: src/obsync_gui/wizard.py:95
+msgid "3. Where to sync it"
+msgstr "3. Dónde sincronizarlo"
+
+#: src/obsync_gui/wizard.py:96
+msgid "Choose one of your rclone remotes and the folder inside it."
+msgstr "Elegí uno de tus remotos de rclone y la carpeta dentro de él."
+
+#: src/obsync_gui/wizard.py:102
+msgid "e.g. Obsidian/MyVault"
+msgstr "p. ej. Obsidian/MiVault"
+
+#: src/obsync_gui/wizard.py:104
+msgid "Folder"
+msgstr "Carpeta"
+
+#: src/obsync_gui/wizard.py:114
+msgid "Plugins, theme and settings"
+msgstr "Plugins, tema y ajustes"
+
+#: src/obsync_gui/wizard.py:123
+msgid "Reload remotes"
+msgstr "Recargar remotos"
+
+#: src/obsync_gui/wizard.py:125
+msgid "Save and continue"
+msgstr "Guardar y seguir"
+
+#: src/obsync_gui/wizard.py:161
+msgid "rclone is not installed."
+msgstr "rclone no está instalado."
+
+#: src/obsync_gui/wizard.py:163
+msgid ""
+"Install it with your distribution's package manager and press “Check again”:"
+msgstr ""
+"Instalalo con el gestor de paquetes de tu distribución y apretá “Volver a "
+"revisar”:"
+
+#: src/obsync_gui/wizard.py:171 src/obsync_gui/wizard.py:178
+#, python-format
+msgid "rclone found: %s"
+msgstr "rclone encontrado: %s"
+
+#: src/obsync_gui/wizard.py:182
+msgid "Choose your vault folder"
+msgstr "Elegí la carpeta de tu vault"
+
+#: src/obsync_gui/wizard.py:202
+msgid "That is not a vault folder. Choose the folder of the vault itself."
+msgstr "Esa no es la carpeta de un vault. Elegí la carpeta del vault."
+
+#: src/obsync_gui/wizard.py:206
+msgid ""
+"This folder has no .obsidian folder. Are you sure it is an Obsidian vault?"
+msgstr "Esta carpeta no tiene .obsidian. ¿Seguro que es un vault de Obsidian?"
+
+#: src/obsync_gui/wizard.py:231
+msgid ""
+"You have no rclone remotes yet. Create one in a terminal with <tt>rclone "
+"config</tt> (choose “n” for a new remote and follow the steps for your "
+"cloud), then press “Reload remotes”."
+msgstr ""
+"Todavía no tenés remotos de rclone. Creá uno en una terminal con <tt>rclone "
+"config</tt> (elegí “n” para un remoto nuevo y seguí los pasos de tu nube) y "
+"después apretá “Recargar remotos”."
+
+#: src/obsync_gui/backend.py:268
+msgid "No periodic backup yet"
+msgstr "Todavía no hay copias periódicas"
+
+#: src/obsync_gui/backend.py:270
+#, python-format
+msgid "Last one: %s"
+msgstr "La última: %s"

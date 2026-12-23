@@ -1,0 +1,26 @@
+# Nunca subir configuración, credenciales, logs ni datos de vaults
+rclone.conf
+*.conf
+config.json
+state.json
+*.log
+*.log.json
+logs/
+backups/
+*.tar.gz
+*.md5
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Traducciones compiladas
+*.mo
+
+# Editores / sistema
+.vscode/
+.idea/
+*.swp
+.DS_Store
+build/

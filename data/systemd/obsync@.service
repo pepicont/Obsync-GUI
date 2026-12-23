@@ -1,0 +1,13 @@
+[Unit]
+Description=Obsync-GUI: %i
+Documentation=https://github.com/pepicont/Obsync-GUI
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/obsync %i
+# Exit codes that are not failures: 75 = another run in progress
+SuccessExitStatus=75
+# Stay out of the way of the desktop
+Nice=10
+IOSchedulingClass=idle

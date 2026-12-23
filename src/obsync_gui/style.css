@@ -1,0 +1,316 @@
+/* Obsync-GUI app. Values from design/App.html and design/Estados.html */
+
+window.obsync,
+window.obsync .main-bg {
+  background-color: #121016;
+  color: #ece9f2;
+  font-family: "Inter", sans-serif;
+}
+window.obsync headerbar {
+  background-color: #17131e;
+  border-bottom: 1px solid #2e2838;
+  box-shadow: none;
+  color: #ece9f2;
+}
+window.obsync headerbar .app-title { font-size: 15px; font-weight: 600; }
+/* header buttons keep GNOME's native size and shape; only the colors follow the design */
+window.obsync headerbar button { color: #ece9f2; }
+window.obsync headerbar windowcontrols button image { background-color: #241f2e; color: #ece9f2; }
+window.obsync headerbar windowcontrols button:hover image { background-color: #2d2739; }
+
+.o-card {
+  background-color: #1a1622;
+  border: 1px solid #2e2838;
+  border-radius: 16px;
+  padding: 24px;
+}
+.o-card.o-list { padding: 8px 18px; }
+.o-card.o-activity { padding: 18px; }
+
+.o-status-icon {
+  background-color: #2a2140;
+  border-radius: 18px;
+  min-width: 64px;
+  min-height: 64px;
+}
+.o-dot { border-radius: 8px; min-width: 12px; min-height: 12px; border: 2px solid #2a2140; }
+.o-dot-ok { background-color: #4ade80; }
+.o-dot-warn { background-color: #fbbf24; }
+.o-dot-error { background-color: #f87171; min-width: 16px; min-height: 16px; border-radius: 8px; }
+.o-dot-error label { color: #000000; font-size: 11px; font-weight: 800; }
+.o-dot-busy { color: #a78bfa; }
+
+.o-title { font-size: 22px; font-weight: 700; color: #ece9f2; }
+.o-subtitle { font-size: 14px; color: #a39db0; }
+.o-muted { font-size: 13px; color: #a39db0; }
+.o-small { font-size: 12px; color: #a39db0; }
+.o-strong { font-size: 15px; font-weight: 500; color: #ece9f2; }
+.o-heading { font-size: 15px; font-weight: 600; color: #ece9f2; }
+.o-value { font-size: 14px; color: #ece9f2; }
+.o-label { font-size: 14px; color: #a39db0; }
+
+progressbar.o-bar trough {
+  min-height: 8px;
+  border-radius: 4px;
+  background-color: #2e2838;
+  border: none;
+}
+progressbar.o-bar progress {
+  min-height: 8px;
+  border-radius: 4px;
+  background-color: #8b5cf6;
+  border: none;
+}
+
+button.o-btn {
+  border-radius: 12px;
+  min-height: 46px;
+  padding: 0 20px;
+  font-size: 15px;
+  font-weight: 600;
+  background-image: none;
+  box-shadow: none;
+}
+button.o-primary { background-color: #7c3aed; color: #ffffff; }
+button.o-primary:hover { background-color: #8b4cf0; }
+button.o-primary:active { background-color: #6d2fd6; }
+button.o-primary:disabled { background-color: #3a2d55; color: #c9bfe0; }
+button.o-secondary { background-color: #241f2e; color: #ece9f2; border: 1px solid #3d3550; }
+button.o-secondary:hover { background-color: #2d2739; }
+button.o-secondary:disabled { color: #6b6676; }
+button.o-danger { background-color: #dc5a5a; color: #1a0b0c; font-weight: 700; }
+button.o-danger:hover { background-color: #e36a6a; }
+button.o-small-btn { min-height: 36px; border-radius: 10px; font-size: 13px; padding: 0 14px; }
+button.o-info {
+  min-width: 24px;
+  min-height: 24px;
+  border-radius: 12px;
+  padding: 0;
+  border: 2px solid #1a1622;
+  background-color: #3a2d55;
+  color: #ece9f2;
+  font-size: 12px;
+  font-weight: 700;
+}
+button.o-link {
+  background: none;
+  box-shadow: none;
+  color: #c4b5fd;
+  font-size: 13px;
+  padding: 0;
+  min-height: 0;
+}
+button.o-link:hover { color: #ddd6fe; }
+button.o-link-muted {
+  background: none;
+  box-shadow: none;
+  color: #8a8396;
+  font-size: 13px;
+  padding: 0;
+  min-height: 0;
+}
+button.o-link-muted:hover { color: #a39db0; }
+button.o-commands {
+  background: none;
+  box-shadow: none;
+  color: #ece9f2;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 4px 0;
+  min-height: 0;
+}
+button.o-commands:hover { color: #c4b5fd; }
+
+.o-banner { border-radius: 16px; padding: 16px 18px; }
+.o-banner-warn { background-color: #251d12; border: 1px solid #5c4418; }
+.o-banner-warn .o-banner-title { color: #ece9f2; }
+.o-banner-warn .o-banner-text { color: #d6c7a8; }
+.o-banner-warn image { color: #fbbf24; }
+button.o-banner-btn {
+  background-color: #33270f;
+  border: 1px solid #5c4418;
+  color: #fde68a;
+  border-radius: 10px;
+  min-height: 36px;
+  padding: 0 14px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.o-banner-error { background-color: #241216; border: 1px solid #4a2026; }
+.o-banner-error .o-banner-title { color: #f3d4d6; }
+.o-banner-error .o-banner-text { color: #f3d4d6; }
+.o-banner-error image { color: #f87171; }
+.o-banner-title { font-size: 14px; font-weight: 600; }
+.o-banner-text { font-size: 13px; }
+
+.o-alert { border-radius: 12px; padding: 12px; font-size: 13px; }
+.o-alert-error { background-color: #241216; border: 1px solid #4a2026; color: #f3d4d6; }
+.o-alert-warn { background-color: #251d12; border: 1px solid #5c4418; color: #fde68a; }
+.o-alert-ok { background-color: #15281d; border: 1px solid #1f4a2e; color: #bbf7d0; }
+
+.o-row { padding: 12px 0; }
+.o-row.o-sep { border-bottom: 1px solid #2e2838; }
+.o-activity-row { padding: 10px 0; }
+.o-activity-row.o-sep { border-bottom: 1px solid #241f2e; }
+.o-activity-dot { min-width: 8px; min-height: 8px; border-radius: 4px; }
+.o-activity-dot.ok { background-color: #4ade80; }
+.o-activity-dot.warn { background-color: #fbbf24; }
+.o-activity-dot.error { background-color: #f87171; }
+.o-activity-dot.info { background-color: #8b5cf6; }
+
+/* iOS-like switches (app-wide, also in Preferences): thin track, round knob */
+switch {
+  background-color: #3d3550;
+  background-image: none;
+  border: none;
+  outline: none;
+  box-shadow: none;
+  border-radius: 999px;
+  padding: 2px;
+  min-width: 0;
+  min-height: 0;
+}
+switch:checked { background-color: #7c3aed; }
+switch:focus-visible { outline: 2px solid #a78bfa; outline-offset: 2px; }
+switch > image { opacity: 0; }
+switch slider {
+  background-color: #ffffff;
+  background-image: none;
+  border: none;
+  min-width: 20px;
+  min-height: 20px;
+  margin: 0;
+  border-radius: 999px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+switch:disabled { opacity: 0.45; }
+
+/* compact number field with -/+ outside (Preferences) */
+entry.o-number {
+  background-color: #121016;
+  border: 1px solid #3d3550;
+  border-radius: 10px;
+  min-height: 34px;
+  padding: 0 4px;
+  color: #ece9f2;
+  font-weight: 600;
+  box-shadow: none;
+  outline: none;
+}
+entry.o-number:focus-within { border-color: #8b5cf6; }
+button.o-round {
+  min-width: 30px;
+  min-height: 30px;
+  padding: 0;
+  border-radius: 999px;
+  background-color: #241f2e;
+  color: #ece9f2;
+  box-shadow: none;
+}
+button.o-round.o-pick { padding: 0 12px; font-size: 13px; font-weight: 600; }
+button.o-round:hover { background-color: #2d2739; }
+.o-pct { color: #a39db0; font-size: 14px; }
+
+window.obsync dropdown > button,
+window.obsync spinbutton,
+window.obsync entry {
+  background-color: #241f2e;
+  border: 1px solid #3d3550;
+  border-radius: 10px;
+  color: #ece9f2;
+  min-height: 36px;
+  font-size: 14px;
+  font-weight: 500;
+}
+window.obsync popover contents {
+  background-color: #241f2e;
+  color: #ece9f2;
+}
+
+.o-footer { font-size: 11px; color: #8a8396; }
+button.o-footer-link { background: none; box-shadow: none; padding: 0; min-height: 0; color: #8a8396; font-size: 11px; }
+button.o-footer-link:hover { color: #a39db0; }
+
+/* dialogs */
+dialog.o-dialog sheet,
+dialog.o-dialog floating-sheet {
+  background-color: #1a1622;
+  border-radius: 20px;
+  color: #ece9f2;
+  font-family: "Inter", sans-serif;
+}
+dialog.o-dialog sheet { border: 1px solid #4c3f6b; }
+
+/* Preferences: same palette as the rest of the app */
+dialog.o-prefs sheet,
+dialog.o-prefs floating-sheet,
+dialog.o-prefs bottom-sheet > sheet {
+  background-color: #1a1622;
+  color: #ece9f2;
+  border: 1px solid #4c3f6b;
+  border-radius: 20px;
+  font-family: "Inter", sans-serif;
+}
+dialog.o-prefs headerbar,
+dialog.o-prefs preferencespage,
+dialog.o-prefs scrolledwindow,
+dialog.o-prefs toolbarview { background-color: transparent; box-shadow: none; }
+dialog.o-prefs headerbar { color: #ece9f2; }
+dialog.o-prefs headerbar .title { font-weight: 700; }
+dialog.o-prefs preferencesgroup > box > box > label.heading,
+dialog.o-prefs preferencesgroup .heading { color: #ece9f2; }
+dialog.o-prefs preferencesgroup .description,
+dialog.o-prefs row .subtitle { color: #a39db0; }
+dialog.o-prefs list.boxed-list {
+  background-color: #121016;
+  border: 1px solid #2e2838;
+  border-radius: 16px;
+  box-shadow: none;
+}
+dialog.o-prefs list.boxed-list > row {
+  background-color: transparent;
+  border-color: #2e2838;
+}
+dialog.o-prefs list.boxed-list > row:hover { background-color: #17131e; }
+dialog.o-prefs dropdown > button,
+dialog.o-prefs comborow button {
+  background-color: #241f2e;
+  border: 1px solid #3d3550;
+  border-radius: 10px;
+  color: #ece9f2;
+}
+dialog.o-prefs popover contents { background-color: #241f2e; color: #ece9f2; }
+dialog.o-prefs button.o-close,
+dialog.o-prefs headerbar windowcontrols button image { background-color: #241f2e; }
+.o-dialog-title { font-size: 18px; font-weight: 700; color: #ece9f2; }
+.o-dialog-icon { background-color: #2a2140; border-radius: 12px; min-width: 40px; min-height: 40px; color: #ece9f2; }
+.o-step-number { color: #a78bfa; font-weight: 700; font-size: 14px; }
+.o-step-text { color: #ddd8e6; font-size: 14px; }
+.o-confirm-title { font-size: 17px; font-weight: 700; }
+button.o-close {
+  background-color: #241f2e;
+  border-radius: 16px;
+  min-width: 32px;
+  min-height: 32px;
+  padding: 0;
+}
+.o-list-box { background-color: #121016; border: 1px solid #2e2838; border-radius: 12px; padding: 4px 12px; }
+.o-list-item { padding: 8px 0; }
+.o-list-item.o-sep { border-bottom: 1px solid #241f2e; }
+.o-mono { font-family: monospace; font-size: 13px; color: #ece9f2; }
+.o-code { background-color: #121016; border: 1px solid #2e2838; border-radius: 10px; padding: 8px 12px; }
+
+/* first-use wizard */
+.o-wizard-card { min-width: 560px; }
+.o-step-dot { min-width: 8px; min-height: 8px; border-radius: 4px; background-color: #3d3550; }
+.o-step-dot.active { background-color: #8b5cf6; min-width: 22px; }
+.o-chip {
+  background-color: #241f2e;
+  border: 1px solid #3d3550;
+  border-radius: 10px;
+  color: #ece9f2;
+  font-size: 13px;
+  padding: 4px 10px;
+  min-height: 0;
+}
+.o-chip:hover { background-color: #2d2739; }
